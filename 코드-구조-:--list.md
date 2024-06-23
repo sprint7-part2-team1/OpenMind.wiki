@@ -1,5 +1,6 @@
 
 # Pages - List
+담당 [@yoooonbong](https://github.com/clyde-yoon) 
 
 <img width="1503" alt="스크린샷 2024-06-24 오전 1 27 09" src="https://github.com/sprint7-part2-team1/OpenMind/assets/118425946/fffbed1e-664f-43ce-905c-0ba4f8eb2112">
 

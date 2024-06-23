@@ -1,1 +1,1 @@
-footer test
+Codeit Sprint7 part2 team1

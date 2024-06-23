@@ -94,4 +94,4 @@ useEffect(() => {
 
 사용자 편의성 개선을 위해 esc키를 누르면 모달창이 닫히고, 질문보내기 버튼을 누르거나 엔터를 누르면 질문을 전송한 뒤 모달창을 닫도록 했습니다.
 
-작성 | [@somang](https://github.com/som0301) 
+작성 | 이소망 [@somang](https://github.com/som0301) 
